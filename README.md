@@ -1,5 +1,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-SOHAIL1996-black?style=flat-square&logo=github)](https://github.com/SOHAIL1996)
 [![GitHub](https://img.shields.io/badge/GitHub-SOHAILGD-black?style=flat-square&logo=github)](https://github.com/SOHAILGD)
+[![GitHub](https://img.shields.io/badge/GitHub-SOHAILMBS-black?style=flat-square&logo=github)](https://github.com/SOHAILMBS)
 
 # Hey 👋 I'm Salman
 
@@ -95,6 +96,7 @@ A Robotics Systems Engineer specializing in mobile robots
 
 - [SOHAIL1996](https://github.com/SOHAIL1996): personal and open-source projects
 - [SOHAILGD](https://github.com/SOHAILGD): work at Grid Dynamics
+- [SOHAILMBS](https://github.com/SOHAILMBS): work at MyBotShop GmbH
 
 ## Portfolio
 
