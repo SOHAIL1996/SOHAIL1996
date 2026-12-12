@@ -1,10 +1,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-SOHAIL1996-black?style=flat-square&logo=github)](https://github.com/SOHAIL1996)
-[![GitHub](https://img.shields.io/badge/GitHub-SOHAILMBS-black?style=flat-square&logo=github)](https://github.com/SOHAILMBS)
+[![GitHub](https://img.shields.io/badge/GitHub-SOHAILGD-black?style=flat-square&logo=github)](https://github.com/SOHAILGD)
 
 # Hey 👋 I'm Salman
 
-A Software Robotics Engineer specializing in mobile robots 
-(wheeled, tracked, bipedal, quadruped), robotic manipulators & Mobile manipulation platforms.
+A Robotics Systems Engineer specializing in mobile robots
+(wheeled, tracked, bipedal, quadruped), robotic manipulators & mobile manipulation platforms.
 
 
 ## Skilled in Programming Languages and Software Tools
@@ -91,15 +91,10 @@ A Software Robotics Engineer specializing in mobile robots
   
 </div>
 
-## GitHub Stats
+## GitHub Accounts
 
-- Opensource GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SOHAIL1996&show_icons=true&theme=radical" alt="Salman's GitHub Stats" >
-
-  <img src="https://github-readme-stats.vercel.app/api?username=SOHAILMBS&show_icons=true&theme=radical" alt="Salman's GitHub Stats" />
-</div>
+- [SOHAIL1996](https://github.com/SOHAIL1996): personal and open-source projects
+- [SOHAILGD](https://github.com/SOHAILGD): work at Grid Dynamics
 
 ## Portfolio
 
